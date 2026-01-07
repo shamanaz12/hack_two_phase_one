@@ -1,0 +1,4 @@
+Created TodoList
+Added task with ID: 1
+Number of todos: 1
+Todo 1: Test task - Pending
